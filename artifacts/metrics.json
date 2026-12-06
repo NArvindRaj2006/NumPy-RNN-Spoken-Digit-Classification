@@ -1,0 +1,10 @@
+{
+  "test_accuracy": 0.16444444444444445,
+  "num_train": 2100,
+  "num_validation": 450,
+  "num_test": 450,
+  "input_features": 13,
+  "hidden_units": 64,
+  "num_classes": 10,
+  "seed": 42
+}
